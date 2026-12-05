@@ -1,0 +1,7 @@
+https://www.python.org/downloads/ - Python 3.10 - Default installation from python.org comes with in-built IDE called IDLE.
+PyCharm - https://www.jetbrains.com/pycharm/download/?section=windows
+Anaconda Distribution* - https://docs.anaconda.com/free/anaconda/install/ 
+Replit Online Code Editor - https://replit.com/~
+
+
+*The one used for this course

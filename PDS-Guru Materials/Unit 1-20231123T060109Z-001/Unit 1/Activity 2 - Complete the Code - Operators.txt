@@ -1,0 +1,10 @@
+#Complete the code below to calculate the BMI
+#BMI = weight in kilograms/square of height in metres
+
+#Get input from the user
+weight = float(input("Enter weights in kgs: "))
+height = float(input("Enter height in metres: "))
+
+#Calculate BMI
+
+#Print the BMI

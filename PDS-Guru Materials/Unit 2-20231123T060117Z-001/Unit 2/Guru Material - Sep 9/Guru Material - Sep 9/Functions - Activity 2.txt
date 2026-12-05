@@ -1,0 +1,11 @@
+Without running the code below, find the output.
+
+def add(num1, num2):
+	return num1+num2
+def sub(num1, num2):
+	return num1-num2
+def mul(num1, num2):
+	return num1*num2
+def div(num1, num2):
+	return num1/num2
+print(add(2, mul(5,div(24,6))

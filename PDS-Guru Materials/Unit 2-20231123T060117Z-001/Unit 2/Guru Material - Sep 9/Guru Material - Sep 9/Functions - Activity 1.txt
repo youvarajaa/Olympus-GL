@@ -1,0 +1,14 @@
+What will be the printed for the below code?
+
+def sample_fn(num):
+    if num<40:
+        return
+        print("Incorrect")
+    if num<80:
+        return "Pass"
+    else:
+        return "Great"
+print(sample_fn(20))
+
+
+

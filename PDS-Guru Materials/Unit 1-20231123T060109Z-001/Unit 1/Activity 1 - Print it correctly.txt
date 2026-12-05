@@ -1,0 +1,13 @@
+1. Correct the error in the following print statements/
+
+print("The course will be complete in 2 years.)
+print("Marks will be published every sem end')
+print(' Barry O' Connor gets good grade always')
+print("e.g. print("Python" + "class")")
+
+
+The output should be printed as below: 
+The course will be complete in 2 years.
+Marks will be published every sem end
+Barry O' Connor gets good grade always
+e.g. print("Python" + "class")

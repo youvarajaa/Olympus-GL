@@ -1,0 +1,6 @@
+What will be the putput if the below statements are executed in the same order?
+lst = [1,12,34,45,10]
+lst.remove(1)
+print(lst)
+lst.pop(1)
+print(lst)

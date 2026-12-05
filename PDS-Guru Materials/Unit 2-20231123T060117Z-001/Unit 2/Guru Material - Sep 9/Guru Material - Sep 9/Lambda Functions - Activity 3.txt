@@ -1,0 +1,11 @@
+Fill the code in dashed lines below:
+
+#The lambda function echo_word gets a word and a positive integer echo as argument and returns the string that is the concatenation of the word echo times.
+
+#lambda function definition
+echo_word = --------------------------
+#call the lambda function with the word 'hey' to be repeated for 4 times
+-----------------------
+
+#Expected Output
+'heyheyheyhey'

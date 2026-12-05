@@ -1,0 +1,15 @@
+Fill the code in dashed lines below:
+
+#The lambda function add_5_weeks gets three inputs in the order year, month and day
+# and returns a date object that adds five weeks to the passed date
+#Import necessary modules before lambda function definition
+
+#import all necessary modules
+---------------------------------
+#lambda function definition
+add_5_weeks = --------------------------
+#call and print the lambda function output with the date 2023,1,30
+-----------------------
+
+#Expected Output
+'2023-03-06'

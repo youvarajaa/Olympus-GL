@@ -1,0 +1,9 @@
+#Fix the error in the code below
+
+#Write a python program which will find 
+#all numbers which are divisible by 9 
+#but are not a multiple of 5 between 2350 and 4356
+
+for i in range(2350,4357):
+    if i%9==0 && i%5 <> 0:
+        print(i)
